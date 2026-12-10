@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ivory-canvas: #fbf7ef;
+    --ivory-warm: #f6efe2;
+    --ivory-card: #fffdf8;
+    --champagne-gold: #c59b43;
+    --champagne-deep: #9c7422;
+    --champagne-light: #e7d19b;
+    --blush-soft: #f3deda;
+    --peach-pastel: #f6e4d5;
+    --maroon-royal: #6e1d2a;
+    --maroon-deep: #52131d;
+    --ink-primary: #2c1810;
+    --ink-muted: #685046;
+  }
+
+  html {
+    font-family: 'Lora', 'Noto Sans Devanagari', Georgia, serif;
+    background-color: var(--ivory-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  nav,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-display {
+    font-family: 'Cormorant Garamond', 'Noto Sans Devanagari', Georgia, serif;
+  }
+
+  .font-devanagari {
+    font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-calligraphy {
+    font-family: 'Great Vibes', 'Cormorant Garamond', cursive;
+  }
+
+  .font-shloka {
+    font-family: 'Amita', 'Noto Sans Devanagari', serif;
+  }
+}
+
+/* Ornamental gold hairline pattern */
+.royal-gold-gradient-text {
+  background: linear-gradient(135deg, #8b6216 0%, #c89f48 45%, #8f6518 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.royal-double-border {
+  box-shadow:
+    inset 0 0 0 1px rgba(197, 155, 67, 0.42),
+    inset 0 0 0 6px #fffdf8,
+    inset 0 0 0 7px rgba(197, 155, 67, 0.25);
+}
+
+/* Lightweight compositor-only falling petals */
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.58;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 40px), 108vh, 0) rotate(var(--spin-deg, 280deg));
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: petalFall var(--fall-duration, 14s) linear var(--fall-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+@keyframes equalizerPulse {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: equalizerPulse 0.9s ease-in-out infinite;
+}
+.animate-eq-2 {
+  animation: equalizerPulse 0.68s ease-in-out 0.2s infinite;
+}
+.animate-eq-3 {
+  animation: equalizerPulse 0.82s ease-in-out 0.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal,
+  .animate-gentle-float,
+  .animate-eq-1,
+  .animate-eq-2,
+  .animate-eq-3 {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

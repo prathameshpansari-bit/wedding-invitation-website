@@ -1,0 +1,14 @@
+{
+  "coverPhoto": "/assets/aistudio/1__3__ee6bc2cf.jpeg",
+  "coverFrameMode": "balanced",
+  "coupleHeroPhoto": "/assets/wedding/couple-main.jpg",
+  "bridePhoto": "/assets/wedding/bride.jpg",
+  "groomPhoto": "/assets/wedding/groom.jpg",
+  "gallery": [],
+  "music": {
+    "url": "/assets/wedding/sajiri-gojiri.mp3",
+    "title": "Sajiri Gojiri — Wedding Song",
+    "isDefault": true,
+    "uploadedAt": "2026-12-10T14:23:00.000Z"
+  }
+}
