@@ -1,0 +1,6 @@
+{
+  "name": "Nirmal & Dhariya | Wedding Invitation",
+  "description": "Join us in celebrating the beautiful wedding of Nirmal and Dhariya on 17 January 2027. Explore our wedding celebrations, photographs, event schedule and venue details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
